@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Console Methods Examples</title>
+</head>
+<body>
+    <h3>Відкрий консоль (F12), щоб побачити всі методи console</h3>
+
+    <script>
+        // 1️⃣ console.info() - вивід інформаційного повідомлення
+        console.info("Це інформаційне повідомлення (info)");
+
+        // 2️⃣ console.warn() - попередження
+        console.warn("Це попередження (warn)");
+
+        // 3️⃣ console.error() - помилка
+        console.error("Це повідомлення про помилку (error)");
+
+        // 4️⃣ console.dir() - вивід властивостей об'єкта як дерево
+        let obj = {name: "Любомир", age: 18, skills: ["JS", "HTML", "CSS"]};
+        console.dir(obj);
+
+        // 5️⃣ console.dirxml() - вивід HTML-елемента або XML як дерево
+        let elem = document.body;
+        console.dirxml(elem);
+
+        // 6️⃣ console.time() та console.timeEnd() - вимірювання часу виконання
+        console.time("timer1");
+        for(let i=0; i<1000000; i++) { Math.sqrt(i); } // приклад обчислень
+        console.timeEnd("timer1");
+
+        // 7️⃣ console.profile() та console.profileEnd() - профілювання коду (в Chrome DevTools)
+        console.profile("Profile1");
+        for(let i=0; i<100000; i++) { Math.log(i+1); } 
+        console.profileEnd("Profile1");
+
+        // 8️⃣ console.assert() - перевірка умови, якщо false - вивід повідомлення
+        let x = 5;
+        console.assert(x > 10, "Помилка: x не більше 10"); // умова false, виведе повідомлення
+        console.assert(x < 10, "Це повідомлення не з'явиться"); // умова true, нічого не виводить
+    </script>
+</body>
+</html>

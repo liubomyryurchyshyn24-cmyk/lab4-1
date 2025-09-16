@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Console.log Приклади</title>
+</head>
+<body>
+    <h3>Відкрий консоль браузера (F12), щоб побачити результати</h3>
+
+    <script>
+        // 1️⃣ Остача від ділення
+        let a = 17;
+        let b = 5;
+        let remainder = a % b;
+        console.log("Остача від ділення %d на %d = %d", a, b, remainder);
+
+        // 2️⃣ Логічна перевірка на нуль
+        let isZeroRemainder = (remainder === 0);
+        console.log("Остача від ділення %d на %d дорівнює нулю? %s", a, b, isZeroRemainder);
+
+        // 3️⃣ Комбінований вивід масиву
+        let arr = [10, 20, 30, 40];
+        console.log("Значення масиву: %d, %d, %d, %d", arr[0], arr[1], arr[2], arr[3]);
+        console.log("Перший елемент масиву як рядок: %s", arr[0]);
+        console.log("Комбінований вивід: перший = %d, другий = %d, текст = %s", arr[0], arr[1], "тут може бути будь-який текст");
+
+        // Додатковий приклад: вивід елементів масиву через цикл
+        for (let i = 0; i < arr.length; i++) {
+            console.log("Елемент %d масиву = %d", i, arr[i]);
+        }
+    </script>
+</body>
+</html>

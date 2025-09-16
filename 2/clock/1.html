@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Годинник</title>
+</head>
+<body onLoad="clock()">
+    <form name="clockForm">
+        Час і дата:
+        <input type="text" name="datetime" size="35" value="">
+    </form>
+    
+    <script>
+        function clock() {
+            const now = new Date();
+            
+            // Отримуємо компоненти часу
+            const hours = now.getHours();
+            const minutes = now.getMinutes();
+            const seconds = now.getSeconds();
+            
+            // Отримуємо компоненти дати
+            const date = now.getDate();
+            const month = now.getMonth() + 1;
+            const year = now.getFullYear();
+            
+            // Форматуємо у відповідності до варіанту: hour$min$sec-year$moun$day
+            const timeStr = hours + "год" + 
+                           (minutes < 10 ? "0" + minutes : minutes) + "хв" + 
+                           (seconds < 10 ? "0" + seconds : seconds);
+            
+            const dateStr = year + "рік" + 
+                           (month < 10 ? "0" + month : month) + "місяць" + 
+                           (date < 10 ? "0" + date : date) + "день";
+            
+            // Об'єднуємо час і дату
+            document.clockForm.datetime.value = timeStr + "сек -" + dateStr;
+            
+            // Оновлюємо кожну секунду
+            setTimeout(clock, 1000);
+        }
+    </script>
+</body>
+</html>

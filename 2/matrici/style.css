@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+input {
+  margin: 5px;
+  padding: 5px;
+  width: 80px;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 5px 10px;
+  text-align: center;
+}
+
+.result {
+  margin-top: 15px;
+  font-weight: bold;
+}
